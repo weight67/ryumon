@@ -1,0 +1,200 @@
+# 竜紋の騎士団 ― CREST OF WYRMS ―
+
+ブラウザで遊べるオリジナルの対戦カードゲームです。スマホ（横画面）にも対応しています。
+
+- iPhone：Safari で開き、共有ボタン →「ホーム画面に追加」で全画面のアプリとして遊べます
+- 長押しでカードの詳細、タップで選択、ドラッグでも出せます
+
+## 素材の出典
+- カードの絵：パブリックドメインの挿絵・版画（Wikimedia Commons）を切り抜き・着色して使用
+- 背景画：パブリックドメインの絵画（Wikimedia Commons）
+- 一部のアイコン：game-icons.net（CC BY 3.0）
+
+### カードの絵に使った作品
+- Alfred Brehm, text. Image - ?「OwlBrehm.jpg」 https://commons.wikimedia.org/wiki/File:OwlBrehm.jpg
+- John Bauer「Ett gammalt bergtroll.jpg」 https://commons.wikimedia.org/wiki/File:Ett_gammalt_bergtroll.jpg
+- John Bauer「Humpe 1 by John Bauer 1912.jpg」 https://commons.wikimedia.org/wiki/File:Humpe_1_by_John_Bauer_1912.jpg
+- John Bauer「John Bauer - "Ho, What a Pipsqueak^ Said the Troll", Bland tomtar och troll, 1912 - NMH 118-1982 - Nationalmuseum.jpg」 https://commons.wikimedia.org/wiki/File:John_Bauer_-_%22Ho,_What_a_Pipsqueak%5E_Said_the_Troll%22,_Bland_tomtar_och_troll,_1912_-_NMH_118-1982_-_Nationalmuseum.jpg
+- 「Gayal (Bos frontalis).png」 https://commons.wikimedia.org/wiki/File:Gayal_(Bos_frontalis).png
+- 「Warzenschwein-drawing.jpg」 https://commons.wikimedia.org/wiki/File:Warzenschwein-drawing.jpg
+- 「Baribal-drawing.jpg」 https://commons.wikimedia.org/wiki/File:Baribal-drawing.jpg
+- Alfred Brehm「Brehms Het Leven der Dieren Zoogdieren Orde 4 Gevlekte Hyena (Hyaena crocuto).jpg」 https://commons.wikimedia.org/wiki/File:Brehms_Het_Leven_der_Dieren_Zoogdieren_Orde_4_Gevlekte_Hyena_(Hyaena_crocuto).jpg
+- Alfred Brehm「Brehms Het Leven der Dieren Zoogdieren Orde 4 Leeuw (Felis leo capensis).jpg」 https://commons.wikimedia.org/wiki/File:Brehms_Het_Leven_der_Dieren_Zoogdieren_Orde_4_Leeuw_(Felis_leo_capensis).jpg
+- 「Hyaenenhund-drawing.jpg」 https://commons.wikimedia.org/wiki/File:Hyaenenhund-drawing.jpg
+- 「Prairiewolf-drawing.jpg」 https://commons.wikimedia.org/wiki/File:Prairiewolf-drawing.jpg
+- 「Schabrackenschakal-drawing.jpg」 https://commons.wikimedia.org/wiki/File:Schabrackenschakal-drawing.jpg
+- 「Mopsfledermaus-drawing.jpg」 https://commons.wikimedia.org/wiki/File:Mopsfledermaus-drawing.jpg
+- Alfred Brehm「Octodon Cumingii.jpg」 https://commons.wikimedia.org/wiki/File:Octodon_Cumingii.jpg
+- Maarten van Heemskerck / Philip Galle「Colossus of Rhodes.jpg」 https://commons.wikimedia.org/wiki/File:Colossus_of_Rhodes.jpg
+- Aliv123「Colossus of rhodes.jpg」 https://commons.wikimedia.org/wiki/File:Colossus_of_rhodes.jpg
+- Philips Galle (graveur), Maarten van Heemskerck (ontwerper),「De Kolossus van Rhodos, objectno PK.OP.13169.jpg」 https://commons.wikimedia.org/wiki/File:De_Kolossus_van_Rhodos,_objectno_PK.OP.13169.jpg
+- Hans Holbein「Hans Holbein - Dance of Death- The Earl - 1929.164 - Cleveland Museum of Art.tif」 https://commons.wikimedia.org/wiki/File:Hans_Holbein_-_Dance_of_Death-_The_Earl_-_1929.164_-_Cleveland_Museum_of_Art.tif
+- Hans Holbein the Younger「Skeletons Making Music (or the Cemetery), from The Dance of Death MET DP-23025-001.jpg」 https://commons.wikimedia.org/wiki/File:Skeletons_Making_Music_(or_the_Cemetery),_from_The_Dance_of_Death_MET_DP-23025-001.jpg
+- Internet Archive Book Images「A treatise on wood engravings - historical and practical (1881) (14776255742).jpg」 https://commons.wikimedia.org/wiki/File:A_treatise_on_wood_engravings_-_historical_and_practical_(1881)_(14776255742).jpg
+- Gustave Doré「122.The Destruction of Leviathan.jpg」 https://commons.wikimedia.org/wiki/File:122.The_Destruction_of_Leviathan.jpg
+- Gustave Doré「Crownedvirgin.jpg」 https://commons.wikimedia.org/wiki/File:Crownedvirgin.jpg
+- Albrecht Dürer「Albrecht Dürer - Hirschkäfer (1505).jpg」 https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Hirschk%C3%A4fer_(1505).jpg
+- Walter Crane (1845–1915)「Blatant Beast.jpg」 https://commons.wikimedia.org/wiki/File:Blatant_Beast.jpg
+- Crane, Walter「Britomart and Marinell.png」 https://commons.wikimedia.org/wiki/File:Britomart_and_Marinell.png
+- Walter Crane「Holiness defeats Error (Crane 1895-1897).jpg」 https://commons.wikimedia.org/wiki/File:Holiness_defeats_Error_(Crane_1895-1897).jpg
+- Internet Archive Book Images「Spenser's Faerie queene. A poem in six books; with the fragment Mutabilite (1895) (14576919210).jpg」 https://commons.wikimedia.org/wiki/File:Spenser%27s_Faerie_queene._A_poem_in_six_books;_with_the_fragment_Mutabilite_(1895)_(14576919210).jpg
+- Internet Archive Book Images「Spenser's Faerie queene. A poem in six books; with the fragment Mutabilite (1895) (14576976928).jpg」 https://commons.wikimedia.org/wiki/File:Spenser%27s_Faerie_queene._A_poem_in_six_books;_with_the_fragment_Mutabilite_(1895)_(14576976928).jpg
+- Internet Archive Book Images「Spenser's Faerie queene. A poem in six books; with the fragment Mutabilite (1895) (14760417661).jpg」 https://commons.wikimedia.org/wiki/File:Spenser%27s_Faerie_queene._A_poem_in_six_books;_with_the_fragment_Mutabilite_(1895)_(14760417661).jpg
+- Walter Crane (1845–1915), Vaine Braggadocchio getting Guyons「Walter Crane, Belphoebe.jpg」 https://commons.wikimedia.org/wiki/File:Walter_Crane,_Belphoebe.jpg
+- 「Galahad BW.jpg」 https://commons.wikimedia.org/wiki/File:Galahad_BW.jpg
+- George Frederic Watts「Galahad.jpg」 https://commons.wikimedia.org/wiki/File:Galahad.jpg
+- George Frederic Watts「George Frederick Watts, 1860-62, Sir Galahad, oil on canvas, 191.8 x 107 cm, Harvard Art Museums, Fogg Museum.jpg」 https://commons.wikimedia.org/wiki/File:George_Frederick_Watts,_1860-62,_Sir_Galahad,_oil_on_canvas,_191.8_x_107_cm,_Harvard_Art_Museums,_Fogg_Museum.jpg
+- Gustave Doré「Elaine, by Alfred Tennyson 02.jpg」 https://commons.wikimedia.org/wiki/File:Elaine,_by_Alfred_Tennyson_02.jpg
+- Gustave Doré「Elaine, by Alfred Tennyson 06.jpg」 https://commons.wikimedia.org/wiki/File:Elaine,_by_Alfred_Tennyson_06.jpg
+- Alfred Tennyson / Gustave Doré「Genièvre (Alfred Tennyson) by Gustave Doré 05.jpg」 https://commons.wikimedia.org/wiki/File:Geni%C3%A8vre_(Alfred_Tennyson)_by_Gustave_Dor%C3%A9_05.jpg
+- Alfred Tennyson / Gustave Doré「Genièvre (Alfred Tennyson) by Gustave Doré 08.jpg」 https://commons.wikimedia.org/wiki/File:Geni%C3%A8vre_(Alfred_Tennyson)_by_Gustave_Dor%C3%A9_08.jpg
+- Alfred Tennyson / Gustave Doré「Genièvre (Alfred Tennyson) by Gustave Doré 10.jpg」 https://commons.wikimedia.org/wiki/File:Geni%C3%A8vre_(Alfred_Tennyson)_by_Gustave_Dor%C3%A9_10.jpg
+- File:Idylls of the King 1.jpg: Gustave Doré
+derivative work:「Idylls of the King 1 cropped.jpg」 https://commons.wikimedia.org/wiki/File:Idylls_of_the_King_1_cropped.jpg
+- 「Idylls of the King 11.jpg」 https://commons.wikimedia.org/wiki/File:Idylls_of_the_King_11.jpg
+- 「Idylls of the King 14.jpg」 https://commons.wikimedia.org/wiki/File:Idylls_of_the_King_14.jpg
+- 「Idylls of the King 15.jpg」 https://commons.wikimedia.org/wiki/File:Idylls_of_the_King_15.jpg
+- 「Idylls of the King 16.jpg」 https://commons.wikimedia.org/wiki/File:Idylls_of_the_King_16.jpg
+- 「Idylls of the King 19.jpg」 https://commons.wikimedia.org/wiki/File:Idylls_of_the_King_19.jpg
+- Gustave Doré「La marche des chevaliers Gustave Doré-topaz-high fidelity v2-2x.jpg」 https://commons.wikimedia.org/wiki/File:La_marche_des_chevaliers_Gustave_Dor%C3%A9-topaz-high_fidelity_v2-2x.jpg
+- Gustave Doré「Francesca da Rimini and Paolo among the lustful, carried by the infernal whirlwind, illustration to Dante’s Inferno by Gustave Doré.jpg」 https://commons.wikimedia.org/wiki/File:Francesca_da_Rimini_and_Paolo_among_the_lustful,_carried_by_the_infernal_whirlwind,_illustration_to_Dante%E2%80%99s_Inferno_by_Gustave_Dor%C3%A9.jpg
+- Gustave Doré (1832 – 1883)「Gustave Doré - Dante Alighieri - Inferno - Plate 65 (Canto XXXI - The Titans).png」 https://commons.wikimedia.org/wiki/File:Gustave_Dor%C3%A9_-_Dante_Alighieri_-_Inferno_-_Plate_65_(Canto_XXXI_-_The_Titans).png
+- Gustave Doré「Gustave Doré - Dante Alighieri - Inferno - Plate 7 (Beatrice).jpg」 https://commons.wikimedia.org/wiki/File:Gustave_Dor%C3%A9_-_Dante_Alighieri_-_Inferno_-_Plate_7_(Beatrice).jpg
+- Gustave Doré「Inferno Canto 3 (148618170).jpg」 https://commons.wikimedia.org/wiki/File:Inferno_Canto_3_(148618170).jpg
+- Gustave Doré「Inferno Canto 5 line 4 Minos.jpg」 https://commons.wikimedia.org/wiki/File:Inferno_Canto_5_line_4_Minos.jpg
+- Jean-Auguste-Dominique Ingres「Fr. Jean Pasquerel (détail d'Ingres, Jeanne d’Arc au sacre du roi Charles VII).jpg」 https://commons.wikimedia.org/wiki/File:Fr._Jean_Pasquerel_(d%C3%A9tail_d%27Ingres,_Jeanne_d%E2%80%99Arc_au_sacre_du_roi_Charles_VII).jpg
+- Albrecht Dürer「Albrecht Dürer - Knight, Death and the Devil - WGA7315.jpg」 https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Knight,_Death_and_the_Devil_-_WGA7315.jpg
+- Albrecht Dürer「Albrecht Dürer detail 1513 - Knight, Death and Devil.jpg」 https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_detail_1513_-_Knight,_Death_and_Devil.jpg
+- John William Waterhouse「John William Waterhouse - Magic Circle (cropped).JPG」 https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_Magic_Circle_(cropped).JPG
+- Gustave Doré「Gustave Doré - Discord and Pridefulness are pleased at the mêlee between Christian and Moorish heroes.jpg」 https://commons.wikimedia.org/wiki/File:Gustave_Dor%C3%A9_-_Discord_and_Pridefulness_are_pleased_at_the_m%C3%AAlee_between_Christian_and_Moorish_heroes.jpg
+- Gustave Doré「Gustave Doré - In Elijah's chariot, St. John and Astolfo travel to the moon.jpg」 https://commons.wikimedia.org/wiki/File:Gustave_Dor%C3%A9_-_In_Elijah%27s_chariot,_St._John_and_Astolfo_travel_to_the_moon.jpg
+- Gustave Doré「Orlando Furioso 1.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_1.jpg
+- Gustave Doré「Orlando Furioso 14.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_14.jpg
+- Gustave Doré「Orlando Furioso 17.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_17.jpg
+- Gustave Doré「Orlando Furioso 18.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_18.jpg
+- Gustave Doré「Orlando Furioso 19.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_19.jpg
+- Gustave Doré「Orlando Furioso 20.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_20.jpg
+- Gustave Doré「Orlando Furioso 25.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_25.jpg
+- Gustave Doré「Orlando Furioso 27.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_27.jpg
+- Gustave Doré「Orlando Furioso 28.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_28.jpg
+- Gustave Doré「Orlando Furioso 30.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_30.jpg
+- Gustave Doré「Orlando Furioso 32.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_32.jpg
+- Gustave Doré「Orlando Furioso 35.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_35.jpg
+- Gustave Doré「Orlando Furioso 36.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_36.jpg
+- User:Holger Thölking「Orlando Furioso 37.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_37.jpg
+- Gustave Doré「Orlando Furioso 4.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_4.jpg
+- Gustave Doré「Orlando Furioso 40.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_40.jpg
+- Gustave Doré「Orlando Furioso 41.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_41.jpg
+- Gustave Doré「Orlando Furioso 48.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_48.jpg
+- Gustave Doré「Orlando Furioso 5.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_5.jpg
+- Gustave Doré「Orlando Furioso 52.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_52.jpg
+- Gustave Doré「Orlando Furioso 53.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_53.jpg
+- Gustave Doré「Orlando Furioso 58.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_58.jpg
+- Gustave Doré「Orlando Furioso 6.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_6.jpg
+- Gustave Doré「Orlando Furioso 60.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_60.jpg
+- Gustave Doré「Orlando Furioso 7.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_7.jpg
+- Gustave Doré「Orlando Furioso 8.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_8.jpg
+- Gustave Doré「Orlando Furioso 9.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_9.jpg
+- Gustave Doré「Orlando Furioso frontispiece of canto XVII.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_frontispiece_of_canto_XVII.jpg
+- Gustave Dore (1832-1883)「Orlando Furioso frontispiece.jpg」 https://commons.wikimedia.org/wiki/File:Orlando_Furioso_frontispiece.jpg
+- Gustave Doré「6-207 Now storming fury rose.jpg」 https://commons.wikimedia.org/wiki/File:6-207_Now_storming_fury_rose.jpg
+- Gustave Doré「6-406 Now night her course began.jpg」 https://commons.wikimedia.org/wiki/File:6-406_Now_night_her_course_began.jpg
+- Gustave Doré「GustaveDoreParadiseLostSatanProfile.jpg」 https://commons.wikimedia.org/wiki/File:GustaveDoreParadiseLostSatanProfile.jpg
+- Gustave Doré「Paradise Lost 1.jpg」 https://commons.wikimedia.org/wiki/File:Paradise_Lost_1.jpg
+- Gustave Doré「Paradise Lost 10.jpg」 https://commons.wikimedia.org/wiki/File:Paradise_Lost_10.jpg
+- Gustave Doré「Paradise Lost 12.jpg」 https://commons.wikimedia.org/wiki/File:Paradise_Lost_12.jpg
+- Gustave Doré「Paradise Lost 18.jpg」 https://commons.wikimedia.org/wiki/File:Paradise_Lost_18.jpg
+- Gustave Doré「Paradise Lost 2.jpg」 https://commons.wikimedia.org/wiki/File:Paradise_Lost_2.jpg
+- Gustave Doré「Paradise Lost 23.jpg」 https://commons.wikimedia.org/wiki/File:Paradise_Lost_23.jpg
+- Gustave Doré「Paradise Lost 25.jpg」 https://commons.wikimedia.org/wiki/File:Paradise_Lost_25.jpg
+- Gustave Doré「Paradise Lost 28.jpg」 https://commons.wikimedia.org/wiki/File:Paradise_Lost_28.jpg
+- Gustave Doré「Paradise Lost 29.jpg」 https://commons.wikimedia.org/wiki/File:Paradise_Lost_29.jpg
+- Gustave Doré「Paradise Lost 3.jpg」 https://commons.wikimedia.org/wiki/File:Paradise_Lost_3.jpg
+- Gustave Doré「Paradise Lost 31.jpg」 https://commons.wikimedia.org/wiki/File:Paradise_Lost_31.jpg
+- Gustave Doré「Paradise Lost 32.jpg」 https://commons.wikimedia.org/wiki/File:Paradise_Lost_32.jpg
+- Gustave Doré「Paradise Lost 38.jpg」 https://commons.wikimedia.org/wiki/File:Paradise_Lost_38.jpg
+- Gustave Doré「Paradise Lost 4.jpg」 https://commons.wikimedia.org/wiki/File:Paradise_Lost_4.jpg
+- Gustave Doré「Paradise Lost 43.jpg」 https://commons.wikimedia.org/wiki/File:Paradise_Lost_43.jpg
+- Gustave Doré「Paradise Lost 45.jpg」 https://commons.wikimedia.org/wiki/File:Paradise_Lost_45.jpg
+- Gustave Doré「Paradise Lost 5.jpg」 https://commons.wikimedia.org/wiki/File:Paradise_Lost_5.jpg
+- Gustave Doré「Paradise Lost 6.jpg」 https://commons.wikimedia.org/wiki/File:Paradise_Lost_6.jpg
+- Gustave Doré「Paradise Lost 9.jpg」 https://commons.wikimedia.org/wiki/File:Paradise_Lost_9.jpg
+- Howard Pyle「Arthur-Pyle Excalibur the Sword.JPG」 https://commons.wikimedia.org/wiki/File:Arthur-Pyle_Excalibur_the_Sword.JPG
+- Howard Pyle「Arthur-Pyle Herald01.JPG」 https://commons.wikimedia.org/wiki/File:Arthur-Pyle_Herald01.JPG
+- Howard Pyle「Arthur-Pyle How Arthur drew forth ye sword.JPG」 https://commons.wikimedia.org/wiki/File:Arthur-Pyle_How_Arthur_drew_forth_ye_sword.JPG
+- Howard Pyle「Arthur-Pyle King Arthur findeth ye old woman in ye hut.JPG」 https://commons.wikimedia.org/wiki/File:Arthur-Pyle_King_Arthur_findeth_ye_old_woman_in_ye_hut.JPG
+- Howard Pyle「Arthur-Pyle King Arthur meets Lady Guinevere.JPG」 https://commons.wikimedia.org/wiki/File:Arthur-Pyle_King_Arthur_meets_Lady_Guinevere.JPG
+- Howard Pyle「Arthur-Pyle King Arthur of Britain.JPG」 https://commons.wikimedia.org/wiki/File:Arthur-Pyle_King_Arthur_of_Britain.JPG
+- Howard Pyle「Arthur-Pyle Mounted Knight.JPG」 https://commons.wikimedia.org/wiki/File:Arthur-Pyle_Mounted_Knight.JPG
+- Howard Pyle「Arthur-Pyle Queen Morgana le Fey.JPG」 https://commons.wikimedia.org/wiki/File:Arthur-Pyle_Queen_Morgana_le_Fey.JPG
+- Howard Pyle「Arthur-Pyle Queen Morgana loses Excalibur His Sheath.JPG」 https://commons.wikimedia.org/wiki/File:Arthur-Pyle_Queen_Morgana_loses_Excalibur_His_Sheath.JPG
+- Howard Pyle「Arthur-Pyle Sir Gawaine the Son of Lot, King of Orkney.JPG」 https://commons.wikimedia.org/wiki/File:Arthur-Pyle_Sir_Gawaine_the_Son_of_Lot,_King_of_Orkney.JPG
+- Howard Pyle「Arthur-Pyle Sir Kay breaketh his sword at ye Tournament.JPG」 https://commons.wikimedia.org/wiki/File:Arthur-Pyle_Sir_Kay_breaketh_his_sword_at_ye_Tournament.JPG
+- Howard Pyle「Arthur-Pyle Sir Kay showeth the mystic sword unto Sir Ector.JPG」 https://commons.wikimedia.org/wiki/File:Arthur-Pyle_Sir_Kay_showeth_the_mystic_sword_unto_Sir_Ector.JPG
+- Howard Pyle「Arthur-Pyle Sir Pellias, The Gentle Knight.JPG」 https://commons.wikimedia.org/wiki/File:Arthur-Pyle_Sir_Pellias,_The_Gentle_Knight.JPG
+- Howard Pyle「Arthur-Pyle The Enchantress Vivien.JPG」 https://commons.wikimedia.org/wiki/File:Arthur-Pyle_The_Enchantress_Vivien.JPG
+- Howard Pyle「Arthur-Pyle The Lady Guinevere.JPG」 https://commons.wikimedia.org/wiki/File:Arthur-Pyle_The_Lady_Guinevere.JPG
+- Howard Pyle「Arthur-Pyle Uther-Pendragon.JPG」 https://commons.wikimedia.org/wiki/File:Arthur-Pyle_Uther-Pendragon.JPG
+- Howard Pyle「Ewaine.png」 https://commons.wikimedia.org/wiki/File:Ewaine.png
+- Howard Pyle「Gawain.jpg」 https://commons.wikimedia.org/wiki/File:Gawain.jpg
+- Howard Pyle「King Mark of Cornwall 11400.jpg」 https://commons.wikimedia.org/wiki/File:King_Mark_of_Cornwall_11400.jpg
+- Howard Pyle「Sir Bors de Ganis (cropped).png」 https://commons.wikimedia.org/wiki/File:Sir_Bors_de_Ganis_(cropped).png
+- Howard Pyle「Sir Bors de Ganis.png」 https://commons.wikimedia.org/wiki/File:Sir_Bors_de_Ganis.png
+- Howard Pyle「Sir Gareth of Orkney (cropped).png」 https://commons.wikimedia.org/wiki/File:Sir_Gareth_of_Orkney_(cropped).png
+- Howard Pyle「Sir Gareth of Orkney.png」 https://commons.wikimedia.org/wiki/File:Sir_Gareth_of_Orkney.png
+- Howard Pyle「Sir Geraint, Son of Erbin.png」 https://commons.wikimedia.org/wiki/File:Sir_Geraint,_Son_of_Erbin.png
+- Howard Pyle「Sir Kay breaketh his sword.jpg」 https://commons.wikimedia.org/wiki/File:Sir_Kay_breaketh_his_sword.jpg
+- Howard Pyle「Sir Lamorack of Gales (cropped).png」 https://commons.wikimedia.org/wiki/File:Sir_Lamorack_of_Gales_(cropped).png
+- Howard Pyle「Sir Lamorack of Gales.png」 https://commons.wikimedia.org/wiki/File:Sir_Lamorack_of_Gales.png
+- Howard Pyle「Sir Launcelot greets Queen Guinevere.png」 https://commons.wikimedia.org/wiki/File:Sir_Launcelot_greets_Queen_Guinevere.png
+- Howard Pyle「Sir Lionel of Britain.png」 https://commons.wikimedia.org/wiki/File:Sir_Lionel_of_Britain.png
+- Howard Pyle「Sir Percival overcometh ye Enchantress Vivien (cropped).png」 https://commons.wikimedia.org/wiki/File:Sir_Percival_overcometh_ye_Enchantress_Vivien_(cropped).png
+- Arthur Rackham「MU KPB 001 The Rhinegold & The Valkyrie - Illustrated by Artur Rackham 600 dpi - 17.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_001_The_Rhinegold_%26_The_Valkyrie_-_Illustrated_by_Artur_Rackham_600_dpi_-_17.jpg
+- Arthur Rackham「MU KPB 001 The Rhinegold & The Valkyrie - Illustrated by Artur Rackham 600 dpi - 18.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_001_The_Rhinegold_%26_The_Valkyrie_-_Illustrated_by_Artur_Rackham_600_dpi_-_18.jpg
+- Arthur Rackham「MU KPB 001 The Rhinegold & The Valkyrie - Illustrated by Artur Rackham 600 dpi - 20.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_001_The_Rhinegold_%26_The_Valkyrie_-_Illustrated_by_Artur_Rackham_600_dpi_-_20.jpg
+- Arthur Rackham「MU KPB 001 The Rhinegold & The Valkyrie - Illustrated by Artur Rackham 600 dpi - 23.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_001_The_Rhinegold_%26_The_Valkyrie_-_Illustrated_by_Artur_Rackham_600_dpi_-_23.jpg
+- Arthur Rackham「MU KPB 001 The Rhinegold & The Valkyrie - Illustrated by Artur Rackham 600 dpi - 24.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_001_The_Rhinegold_%26_The_Valkyrie_-_Illustrated_by_Artur_Rackham_600_dpi_-_24.jpg
+- Arthur Rackham「MU KPB 001 The Rhinegold & The Valkyrie - Illustrated by Artur Rackham 600 dpi - 27.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_001_The_Rhinegold_%26_The_Valkyrie_-_Illustrated_by_Artur_Rackham_600_dpi_-_27.jpg
+- Arthur Rackham「MU KPB 001 The Rhinegold & The Valkyrie - Illustrated by Artur Rackham 600 dpi - 28.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_001_The_Rhinegold_%26_The_Valkyrie_-_Illustrated_by_Artur_Rackham_600_dpi_-_28.jpg
+- Arthur Rackham「MU KPB 001 The Rhinegold & The Valkyrie - Illustrated by Artur Rackham 600 dpi - 30.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_001_The_Rhinegold_%26_The_Valkyrie_-_Illustrated_by_Artur_Rackham_600_dpi_-_30.jpg
+- Arthur Rackham「MU KPB 001 The Rhinegold & The Valkyrie - Illustrated by Artur Rackham 600 dpi - 35.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_001_The_Rhinegold_%26_The_Valkyrie_-_Illustrated_by_Artur_Rackham_600_dpi_-_35.jpg
+- Arthur Rackham「MU KPB 001 The Rhinegold & The Valkyrie - Illustrated by Artur Rackham 600 dpi - 36.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_001_The_Rhinegold_%26_The_Valkyrie_-_Illustrated_by_Artur_Rackham_600_dpi_-_36.jpg
+- Arthur Rackham「MU KPB 001 The Rhinegold & The Valkyrie - Illustrated by Artur Rackham 600 dpi - 38.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_001_The_Rhinegold_%26_The_Valkyrie_-_Illustrated_by_Artur_Rackham_600_dpi_-_38.jpg
+- Arthur Rackham「MU KPB 001 The Rhinegold & The Valkyrie - Illustrated by Artur Rackham 600 dpi - 39.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_001_The_Rhinegold_%26_The_Valkyrie_-_Illustrated_by_Artur_Rackham_600_dpi_-_39.jpg
+- Arthur Rackham「MU KPB 001 The Rhinegold & The Valkyrie - Illustrated by Artur Rackham 600 dpi - 40.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_001_The_Rhinegold_%26_The_Valkyrie_-_Illustrated_by_Artur_Rackham_600_dpi_-_40.jpg
+- Arthur Rackham「MU KPB 001 The Rhinegold & The Valkyrie - Illustrated by Artur Rackham 600 dpi - 41.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_001_The_Rhinegold_%26_The_Valkyrie_-_Illustrated_by_Artur_Rackham_600_dpi_-_41.jpg
+- Arthur Rackham「MU KPB 001 The Rhinegold & The Valkyrie - Illustrated by Artur Rackham 600 dpi - 5.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_001_The_Rhinegold_%26_The_Valkyrie_-_Illustrated_by_Artur_Rackham_600_dpi_-_5.jpg
+- Arthur Rackham「MU KPB 001 The Rhinegold & The Valkyrie - Illustrated by Artur Rackham 600 dpi - 9.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_001_The_Rhinegold_%26_The_Valkyrie_-_Illustrated_by_Artur_Rackham_600_dpi_-_9.jpg
+- Arthur Rackham「Alberich hagen.jpg」 https://commons.wikimedia.org/wiki/File:Alberich_hagen.jpg
+- Arthur Rackham「MU KPB 002 Siegfried & the Twilight of the Gods 05.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_002_Siegfried_%26_the_Twilight_of_the_Gods_05.jpg
+- Arthur Rackham「MU KPB 002 Siegfried & the Twilight of the Gods 06.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_002_Siegfried_%26_the_Twilight_of_the_Gods_06.jpg
+- Arthur Rackham「MU KPB 002 Siegfried & the Twilight of the Gods 08.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_002_Siegfried_%26_the_Twilight_of_the_Gods_08.jpg
+- Arthur Rackham「MU KPB 002 Siegfried & the Twilight of the Gods 10.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_002_Siegfried_%26_the_Twilight_of_the_Gods_10.jpg
+- Arthur Rackham「MU KPB 002 Siegfried & the Twilight of the Gods 11.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_002_Siegfried_%26_the_Twilight_of_the_Gods_11.jpg
+- Arthur Rackham「MU KPB 002 Siegfried & the Twilight of the Gods 12.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_002_Siegfried_%26_the_Twilight_of_the_Gods_12.jpg
+- Arthur Rackham「MU KPB 002 Siegfried & the Twilight of the Gods 13.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_002_Siegfried_%26_the_Twilight_of_the_Gods_13.jpg
+- Arthur Rackham「MU KPB 002 Siegfried & the Twilight of the Gods 14.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_002_Siegfried_%26_the_Twilight_of_the_Gods_14.jpg
+- Arthur Rackham「MU KPB 002 Siegfried & the Twilight of the Gods 15.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_002_Siegfried_%26_the_Twilight_of_the_Gods_15.jpg
+- Arthur Rackham「MU KPB 002 Siegfried & the Twilight of the Gods 26.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_002_Siegfried_%26_the_Twilight_of_the_Gods_26.jpg
+- Arthur Rackham「MU KPB 002 Siegfried & the Twilight of the Gods 28.jpg」 https://commons.wikimedia.org/wiki/File:MU_KPB_002_Siegfried_%26_the_Twilight_of_the_Gods_28.jpg
+- Arthur Rackham「Ring15.jpg」 https://commons.wikimedia.org/wiki/File:Ring15.jpg
+- Arthur Rackham「Ring35.jpg」 https://commons.wikimedia.org/wiki/File:Ring35.jpg
+- Arthur Rackham「Ring36.jpg」 https://commons.wikimedia.org/wiki/File:Ring36.jpg
+- Arthur Rackham「Ring37.jpg」 https://commons.wikimedia.org/wiki/File:Ring37.jpg
+- Arthur Rackham「Ring38.jpg」 https://commons.wikimedia.org/wiki/File:Ring38.jpg
+- Arthur Rackham「Ring39.jpg」 https://commons.wikimedia.org/wiki/File:Ring39.jpg
+- Arthur Rackham「Ring40.jpg」 https://commons.wikimedia.org/wiki/File:Ring40.jpg
+- Arthur Rackham「Ring41.jpg」 https://commons.wikimedia.org/wiki/File:Ring41.jpg
+- Arthur Rackham「Ring42.jpg」 https://commons.wikimedia.org/wiki/File:Ring42.jpg
+- Arthur Rackham「Ring43.jpg」 https://commons.wikimedia.org/wiki/File:Ring43.jpg
+- Arthur Rackham「Ring44.jpg」 https://commons.wikimedia.org/wiki/File:Ring44.jpg
+- Arthur Rackham「Ring46.jpg」 https://commons.wikimedia.org/wiki/File:Ring46.jpg
+- Arthur Rackham「Ring47.jpg」 https://commons.wikimedia.org/wiki/File:Ring47.jpg
+- Arthur Rackham「Ring48.jpg」 https://commons.wikimedia.org/wiki/File:Ring48.jpg
+- Arthur Rackham「Ring50.jpg」 https://commons.wikimedia.org/wiki/File:Ring50.jpg
+- Arthur Rackham「Ring51.jpg」 https://commons.wikimedia.org/wiki/File:Ring51.jpg
+- Arthur Rackham「Ring52.jpg」 https://commons.wikimedia.org/wiki/File:Ring52.jpg
+- Arthur Rackham「Ring55.jpg」 https://commons.wikimedia.org/wiki/File:Ring55.jpg
+- Arthur Rackham「Ring56.jpg」 https://commons.wikimedia.org/wiki/File:Ring56.jpg
+- Arthur Rackham「Ring57.jpg」 https://commons.wikimedia.org/wiki/File:Ring57.jpg
+- Arthur Rackham「Ring59.jpg」 https://commons.wikimedia.org/wiki/File:Ring59.jpg

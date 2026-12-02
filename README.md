@@ -9,6 +9,7 @@
 - 音楽（一部）：魔王魂「戦慄の旋律」「魔法大戦」 https://maou.audio/
 - 効果音：効果音ラボ https://soundeffect-lab.info/
 - 音楽・声：ユーフルカ https://youfulca.com/
+- 女性の声：【提供】勇者は声を手に入れた！ https://taiyakimh.wixsite.com/taiyakiya/bravevoice-top 【アクター】ひなまつり、しのぶ、森羅真理、竜ヶ崎翠、zero@、狛茉璃奈、宮本真綺、みるきら、伊菜、紫月むら、まさきふぁん、密、あなたのおねえちゃん、miu、水斗ののか
 - カードの絵：パブリックドメインの挿絵・版画（Wikimedia Commons）を切り抜き・着色して使用
 - 背景画：パブリックドメインの絵画（Wikimedia Commons）
 - 一部のアイコン：game-icons.net（CC BY 3.0）

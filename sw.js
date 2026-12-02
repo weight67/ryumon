@@ -1,7 +1,7 @@
 // 竜紋の騎士団：電波がなくても遊べるようにする仕組み（サービスワーカー）
 // - ゲーム本体（index.html）は「まずネットから、だめなら保存してある版」：更新はすぐ届き、圏外でも起動できる
 // - 音（m/ s/ v/ の .bin）は「一度読み込んだものを保存して使う」：一度鳴った曲・効果音・声は圏外でも鳴る
-const CACHE = 'ryumon-v2';
+const CACHE = 'ryumon-v3';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-512.png'];
 
 self.addEventListener('install', (e) => {
@@ -19,6 +19,8 @@ self.addEventListener('fetch', (e) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
+  // 過去の版（歴史館）は保存しない（今の版の保存を上書きしないように）
+  if (url.pathname.includes('/history/')) return;
   const isPage = req.mode === 'navigate' || url.pathname.endsWith('/') || url.pathname.endsWith('.html');
   if (isPage) {
     // まずネット（新しい版）。圏外なら保存してある版

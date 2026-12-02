@@ -7,6 +7,7 @@
 
 ## 素材の出典
 - 音楽（一部）：魔王魂「戦慄の旋律」「魔法大戦」 https://maou.audio/
+- 効果音：効果音ラボ https://soundeffect-lab.info/
 - カードの絵：パブリックドメインの挿絵・版画（Wikimedia Commons）を切り抜き・着色して使用
 - 背景画：パブリックドメインの絵画（Wikimedia Commons）
 - 一部のアイコン：game-icons.net（CC BY 3.0）

@@ -1,7 +1,7 @@
 // 竜紋の騎士団：電波がなくても遊べるようにする仕組み（サービスワーカー）
 // - ゲーム本体（index.html）は「まずネットから、だめなら保存してある版」：更新はすぐ届き、圏外でも起動できる
 // - 音（m/ s/ v/ の .bin）は「一度読み込んだものを保存して使う」：一度鳴った曲・効果音・声は圏外でも鳴る
-const CACHE = 'ryumon-v4'; // 絵（ai/）の中身を入れ替えたら番号を上げる（同じファイル名の古い絵が残らないように）
+const CACHE = 'ryumon-v5'; // 絵（ai/）の中身を入れ替えたら番号を上げる（同じファイル名の古い絵が残らないように）
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-512.png'];
 
 self.addEventListener('install', (e) => {
